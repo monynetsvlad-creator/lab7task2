@@ -12,3 +12,4 @@ D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\refint\labwork7Task2.dll
 D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.pdb
 D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.genruntimeconfig.cache
 D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\ref\labwork7Task2.dll
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.sourcelink.json
