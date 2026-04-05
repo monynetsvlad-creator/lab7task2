@@ -1,0 +1,14 @@
+D:\labwork7Task2\labwork7Task2\bin\Debug\net9.0\labwork7Task2.exe
+D:\labwork7Task2\labwork7Task2\bin\Debug\net9.0\labwork7Task2.deps.json
+D:\labwork7Task2\labwork7Task2\bin\Debug\net9.0\labwork7Task2.runtimeconfig.json
+D:\labwork7Task2\labwork7Task2\bin\Debug\net9.0\labwork7Task2.dll
+D:\labwork7Task2\labwork7Task2\bin\Debug\net9.0\labwork7Task2.pdb
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.GeneratedMSBuildEditorConfig.editorconfig
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.AssemblyInfoInputs.cache
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.AssemblyInfo.cs
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.csproj.CoreCompileInputs.cache
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.dll
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\refint\labwork7Task2.dll
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.pdb
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\labwork7Task2.genruntimeconfig.cache
+D:\labwork7Task2\labwork7Task2\obj\Debug\net9.0\ref\labwork7Task2.dll
