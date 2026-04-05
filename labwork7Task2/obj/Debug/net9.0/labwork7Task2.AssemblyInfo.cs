@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("labwork7Task2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d38da3ea647c0bc406da0186f5574004c36709af")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0acb6bd14000d22b475c820019ae5f029d1229e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("labwork7Task2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("labwork7Task2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
